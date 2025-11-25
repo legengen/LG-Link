@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: LG-Link
+  datasource:
+    url: jdbc:mysql://localhost:3306/lglink?autoReconnect=true&useSSL=false
+    username: lgg
+    password: 159486
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
